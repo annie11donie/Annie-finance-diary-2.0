@@ -1,1 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Finance Diary" />
+  <title>My Finance Diary ♡ 專屬理財記帳本</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-cream: #FAF7F5;
+      --card-white: #FFFFFF;
+      --rose-soft: #F3E4E6;
+      --rose-pill: #EFE0E2;
+      --rose-border: #E6D2D5;
+      --rose-accent: #8C5861;
+      --rose-dark: #6E424A;
+      --text-main: #4A3B3E;
+      --text-muted: #9A888B;
+      --income-red: #D93848;
+      --expense-green: #1E9E63;
+    }
+    body {
+      background-color: var(--bg-cream);
+      color: var(--text-main);
+      font-family: 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-tap-highlight-color: transparent;
+      overscroll-behavior-y: none;
+    }
+    .font-serif-title { font-family: 'Cormorant Garamond', Georgia, serif; }
+    .income-text { color: var(--income-red); }
+    .expense-text { color: var(--expense-green); }
+    .soft-card {
+      background-color: var(--card-white);
+      border: 1px solid var(--rose-border);
+      box-shadow: 0 2px 10px rgba(140, 88, 97, 0.04);
+    }
+    .rose-card {
+      background-color: var(--rose-soft);
+      border: 1px solid var(--rose-border);
+    }
+    .rose-btn {
+      background-color: var(--rose-pill);
+      border: 1px solid var(--rose-border);
+      color: var(--text-main);
+      transition: all 0.15s ease;
+    }
+    .rose-btn:active { transform: scale(0.98); background-color: #E7D2D5; }
+    .rose-primary-btn {
+      background-color: var(--
 
